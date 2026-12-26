@@ -2,7 +2,7 @@
 
 Part of [primorial-bases](https://github.com/nikiminchev/primorial-bases) · [English](README.md)
 
-**Basi di numerazione in primoriali: un solo ultimo cifro? — un solo ultimo cifra risponde a tutti i test di divisibilità per i piccoli numeri primi.**
+**Basi di numerazione in primoriali: una sola ultima cifra risponde a tutti i test di divisibilità per i piccoli numeri primi.**
 
 La primalità non è una proprietà del solo numero; il controllo di primalità è una proprietà della rappresentazione. In una base B divisibile per un numero primo p, la divisibilità per p si legge direttamente dall'ultima cifra. Scegliendo B come un primoriale (prodotto dei primi k numeri primi), tutti i k test si riducono a una sola lettura di una sola cifra.
 

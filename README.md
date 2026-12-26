@@ -49,44 +49,6 @@ See [RESEARCH.md](RESEARCH.md) and [PRINCIPLES.md](PRINCIPLES.md).
 
 Documentation: EU open reuse licence / CC BY-SA 4.0. Attribution required: Nikolay Minchev, co-developed with Vibe (Mistral AI, GLM).
 
----
+**Languages:** [English](README.md) · [Български](README_BG.md) · [Hrvatski](README_HR.md) · [Čeština](README_CS.md) · [Dansk](README_DA.md) · [Nederlands](README_NL.md) · [Eesti](README_ET.md) · [Suomi](README_FI.md) · [Français](README_FR.md) · [Deutsch](README_DE.md) · [Ελληνικά](README_EL.md) · [Magyar](README_HU.md) · [Gaeilge](README_GA.md) · [Italiano](README_IT.md) · [Latviešu](README_LV.md) · [Lietuvių](README_LT.md) · [Malti](README_MT.md) · [Polski](README_PL.md) · [Português](README_PT.md) · [Română](README_RO.md) · [Slovenčina](README_SK.md) · [Slovenščina](README_SL.md) · [Español](README_ES.md) · [Svenska](README_SV.md) — all 24 official EU languages.
 
-# Български (BG)
-
-**Основи на бройните системи като примориали: една-единствена последна цифра отговаря на всички тестове за делимост с малки прости числа.**
-
-Простотата не е свойство само на числото; *проверката* за простота е свойство на репрезентацията. В основа B, кратна на просто p, делимостта по p се чете от последната цифра. Ако B е **примориал** (произведение на първите k прости), k-те теста се свеждат до **едно четене на една цифра**.
-
-Самозванците 51 = 3×17 и 57 = 3×19 се крият в десетична система, но в основа 3 завършват на 0 — разобличени от самата основа.
-
-Проверено върху рекордното мерсеновo просто 2^136,279,841 − 1: в основа 7# = 510 510 последната му цифра е 409 531; в 23# = 223 092 870 — 45 334 411; в 31# = 200 560 490 130 — 59 611 130 701. НОД с основата е 1 във всички случаи: едно число, седем/девет/единадесет доказателства.
-
-Структурно следствие: последната цифра е по конструкция взаимно проста с основата, така че всички и прости делители лежат отвъд обхвата на примориала (53 > 17, 67 > 23, 2297 > 31).
-
-## Лиценз
-
-Документация: EU open reuse / CC BY-SA 4.0. Авторство: Nikolay Minchev, съразработено с Vibe (Mistral AI, GLM).
-
----
-
-# Français (FR)
-
-**Bases de numération en primorielles : un seul dernier chiffre répond à tous les tests de divisibilité par les petits nombres premiers.**
-
-Dans une base B divisible par un nombre premier p, la divisibilité par p se lit directement sur le dernier chiffre. En choisissant B comme une **primorielle** (produit des k premiers nombres premiers), les k tests se réduisent à **une seule lecture d'un seul chiffre**.
-
-Vérifié sur le nombre premier de Mersenne record 2^136 279 841 − 1 : en base 7# = 510 510, le dernier chiffre est 409 531 (pgcd avec la base = 1) ; en base 23# = 223 092 870, c'est 45 334 411 ; en base 31# = 200 560 490 130, c'est 59 611 130 701.
-
-Licence : réutilisation ouverte UE / CC BY-SA 4.0. Attribution : Nikolay Minchev, co-développé avec Vibe (Mistral AI, GLM).
-
----
-
-# Deutsch (DE)
-
-**Primorial-Basen: eine einzige letzte Ziffer beantwortet alle Teilbarkeitstests durch kleine Primzahlen.**
-
-In einer Basis B, die durch eine Primzahl p teilbar ist, liest sich die Teilbarkeit durch p direkt an der letzten Ziffer. Wählt man B als **Primorial** (Produkt der ersten k Primzahlen), fallen k Tests auf **eine einzige Ziffer** zusammen.
-
-Geprüft an der rekordhaltigen Mersenne-Primzahl 2^136.279.841 − 1: in Basis 7# = 510.510 ist die letzte Ziffer 409.531 (ggT mit der Basis = 1); in Basis 23# = 223.092.870: 45.334.411; in Basis 31# = 200.560.490.130: 59.611.130.701.
-
-Lizenz: EU open reuse / CC BY-SA 4.0. Namensnennung: Nikolay Minchev, mitentwickelt mit Vibe (Mistral AI, GLM).
+All 24 EU-language versions are in the files linked above. Translations are AI-assisted (Vibe, Mistral AI, GLM); corrections welcome.
