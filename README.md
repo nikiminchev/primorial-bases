@@ -39,6 +39,10 @@ Impostors like 51, 57 (multiples of covered primes) are structurally impossible 
 
 Every new prime extends the primorial (31# → add 37 → 37# → …). The chain is endless exactly as the list of primes is (Euclid). The gain shrinks logarithmically: the record shrinks 41.0M → 7.19M → 4.91M → 3.63M digits while the base grows exponentially.
 
+## Repository note (rules)
+
+This repository was created as a SHA-1 Git repository and, per the author's convention (2026-12-26), all new repositories created from that point onward as SHA-1 are developed directly in place — no migration to a native SHA-256 repository, no "*-sha256" continuation.
+
 See [RESEARCH.md](RESEARCH.md) and [PRINCIPLES.md](PRINCIPLES.md).
 
 ## License
